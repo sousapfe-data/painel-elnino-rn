@@ -41,11 +41,8 @@ Situação de referência: 1º de dezembro de 2026.
 - **Panorama por região** (na aba Painel): indicadores somados por mesorregião, microrregião, região intermediária ou imediata.
 
 - **Painel:** mapa, números-chave, infraestrutura, reservatórios, qualidade da água, SIAGAS e tabela dos 167 municípios.
-- **Plano de ação:** síntese do Plano Estadual de Enfrentamento aos Efeitos do El Niño 2026–2027, da Matriz Interinstitucional de Ações (aba Cópia de Matriz_Original, 12/12/2026) e do Relatório de cruzamento estratégico: valor por eixo e por fonte, perfil das 84 subações, matriz interativa eixo × risco com filtros (inclusive por órgão) e busca, **poços por órgão** (`#plano-pocos`), matriz de probabilidade × impacto dos 11 riscos, níveis operacionais, governança e indicadores. A parte final cruza a matriz com os dados do painel: nove achados, quadro necessidade × cobertura com a lista de municípios, ficha de cada município com as ações que o alcançam e alertas técnicos, e tabela dos 167. Links diretos: `#plano`, `#plano-eixos`, `#plano-cruz`, `#plano-mun`.
+- **Plano de ação:** síntese do Plano Estadual de Enfrentamento aos Efeitos do El Niño 2026–2027, da Matriz Interinstitucional de Ações e do Relatório de cruzamento estratégico: valor por eixo e por fonte, perfil das 87 subações, matriz interativa eixo × risco com filtros e busca, matriz de probabilidade × impacto dos 11 riscos, níveis operacionais, governança e indicadores. A parte final cruza a matriz com os dados do painel: nove achados, quadro necessidade × cobertura com a lista de municípios, ficha de cada município com as ações que o alcançam e alertas técnicos, e tabela dos 167. Links diretos: `#plano`, `#plano-eixos`, `#plano-cruz`, `#plano-mun`.
 - **Documentos para download** (na aba Plano de ação, `#plano-dl`): caderno técnico em PDF e planilha XLSX, consolidados ou por eixo, gerados na pasta `downloads/`. O PDF tem capa no padrão do Plano Estadual, indicadores, gráficos, matriz de riscos, matriz de ações, achados da aderência territorial e notas metodológicas; a planilha tem resumo calculado por fórmulas, gráficos, subações, riscos, achados e, no consolidado e no Eixo 2, a aba de municípios.
-- **Cronograma** (`#cronograma`): as faixas de prazo da matriz (menos de 2 meses, 2 a 4 meses, mais de 4 meses) numa linha do tempo de 12 meses a partir do mês de início escolhido, com o número de ações em andamento a cada mês e filtros por eixo, órgão e prazo.
-- **Orçamento** (`#orcamento`): investimento = recurso em caixa + estadual a buscar + federal a buscar, com a meta de executar tudo em 3 meses (3/12 do ano): desembolso mês a mês, composição, distribuição por eixo e por órgão, compatibilidade dos prazos com a meta e tabela das ações com situação (pronta, parcial, a captar).
-- **Escolas** (`#escolas`): as 112 escolas estaduais em alerta hídrico do levantamento da SEEC (Censo Escolar 2025): mapa por município, ranking por impacto hídrico, o que cada escola tem ou não tem (água, saneamento, estrutura e conforto) e as ações propostas pela SEEC.
 - **Metodologia:** para cada tema do mapa, o que mede, a conta, as classes, a fonte com ano e os limites, com 24 referências numeradas (`#metodologia`).
 - **Relatório por município:** escolha um município (ou clique nele no mapa e depois em "Ver relatório completo") para ver numa página emergência e risco, população, água subterrânea, reservatórios, abastecimento rural (com a lista de escolas públicas rurais), qualidade da água e a comparação com a média do RN. Dá para imprimir ou salvar em PDF e copiar um resumo em texto. Cada relatório tem link próprio: `#r-<código IBGE>`, por exemplo `#r-2403103` para Currais Novos.
 
@@ -173,7 +170,7 @@ A coluna `% em operação` do painel é calculada como tubulares_em_operacao ÷ 
 
 ### Plano de ação
 
-- `dados/matriz_acoes.csv`: as 84 subações da Matriz Interinstitucional (aba Cópia de Matriz_Original, 12/12/2026), com eixo, ação, responsável, tipo, prioridade, nível, risco, quantidade, valor, abrangência, prazo (meses), origem do recurso e as cinco colunas de fonte. Linha A48 corrigida (colunas deslocadas na planilha) e códigos `A.2.x` padronizados como `A2.x`.
+- `dados/matriz_acoes.csv`: as 87 subações da Matriz Interinstitucional (aba Matriz_Original), com eixo, ação, responsável, tipo, prioridade, nível, risco, quantidade, valor, abrangência, prazo (meses), origem do recurso e as cinco colunas de fonte. Linha A48 corrigida (colunas deslocadas na planilha) e códigos `A.2.x` padronizados como `A2.x`.
 - `dados/plano_cruzamento_municipios.csv`: necessidade (1 a 4), cobertura (A a D), PISF, ações que citam o município, classe de lacuna (1 a 6) e os indicadores usados na leitura técnica.
 
 As colunas de fonte da matriz não são exclusivas em algumas linhas (Garantia Safra A42.1 e cisternas A2.8), por isso somam 102% do valor total.
@@ -216,26 +213,6 @@ Dados reunidos em 01/12/2026.
 A população total usada no mapa, nas fichas, no relatório e no cruzamento com o plano é a estimativa do IBGE para 1º de julho de 2025 (SIDRA, tabela 6579), coluna `pop_estimada_2025`. As colunas `pop_total_2022` e `pop_rural_2022` são do Censo Demográfico 2022, a única fonte oficial com recorte urbano/rural por município; o percentual rural continua referido a 2022.
 
 
-## Versão 7 (13/12/2026)
-
-### Matriz: aba Cópia de Matriz_Original
-O painel passou a usar só a aba **Cópia de Matriz_Original** da planilha *Matriz Enfrentamento_03_12_2026.xlsm* (Drive, versão de 12/12/2026). São 84 subações e R$ 530.600.215,91 somados linha a linha (o rodapé da planilha soma R$ 529.368.005,90 porque não conta valores digitados como texto). Linhas sem código recebem `L` + número da linha (por exemplo, `L19` é a adutora emergencial Acari–Carnaúba dos Dantas–Parelhas). Na nova versão as colunas de recurso estão em outra ordem (U caixa, V estadual a buscar, W estadual empenhado, X federal garantido, Y federal a buscar); o painel lê cada uma pelo nome.
-
-Com a matriz nova, a cobertura estrutural por município foi recalculada: saíram as ações nominais A2.23, A2.25, A2.28, A2.30 e A2.31 da versão anterior; entraram A2.29 (Parelhas, recurso em caixa, cobertura B) e L19 (adutora sem recurso garantido, cobertura C). Mudaram de classe 12 municípios, entre eles Areia Branca e Porto do Mangue (de B para D) e São João do Sabugi (de B para C).
-
-### Plano orçamentário
-- Investimento = caixa + estadual a buscar + federal a buscar = R$ 106,3 milhões (caixa R$ 16,7 mi; estadual a buscar R$ 21,3 mi; federal a buscar R$ 68,3 mi).
-- Meta de execução em 3 meses: R$ 35,4 milhões por mês. O caixa cobre 47% do primeiro mês.
-- Federal garantido (R$ 24,3 mi) e estadual empenhado (R$ 2,0 mi) ficam fora da conta do investimento, como definido para o plano.
-
-### Escolas
-- `dados/escolas_alerta_hidrico_seec.csv`: as 112 escolas da aba LEVANTAMENTO da planilha da SEEC (*ACOES_EL_NINO_LEVANTAMENTO_ESCOLAS_ESTADUAIS_v2.xlsx*), com prioridade, matrículas, fontes de água e infraestrutura. A planilha da Educação tem estrutura diferente da matriz online; as 24 ações que ela propõe (A54 a A57 da SEEC) aparecem na aba Escolas, separadas da matriz.
-- Ordem do ranking: prioridade da SEEC; depois pontos de fragilidade (sem rede pública 3, carro-pipa 3, município em alerta da Caern 2 ou em emergência 1, zona rural 1); depois matrículas.
-- O censo não traz coordenadas das escolas urbanas, por isso o mapa da aba agrupa as escolas por município.
-
-### Downloads
-- `downloads/matriz_acoes_2026-12-12.xlsx`: orçamento com fórmulas, subações e escolas em alerta. Os cadernos em PDF e XLSX por eixo continuam os de 05/12, feitos com a versão anterior da matriz.
-
 ## Versão 6 (07/12/2026)
 
 ### Social, povos e comunidades tradicionais e assentamentos
@@ -260,3 +237,29 @@ Com a matriz nova, a cobertura estrutural por município foi recalculada: saíra
 ### Comunidades quilombolas certificadas pela Fundação Cultural Palmares (07/12/2026)
 
 A camada e a avaliação passaram a incluir as 40 comunidades quilombolas certificadas pela Fundação Cultural Palmares no RN (332 comunidades no total). Oito coincidem com os territórios do INCRA e mantêm o polígono, agora com o nome da certidão (Jatobá, Acauã, Aroeira, Capoeiras, Sítio Pavilhão, Boa Vista dos Negros, Nova Descoberta e Macambira). As outras 32 não têm coordenadas: aparecem com contorno tracejado em volta de um ponto interno do município, e seus indicadores locais (solo, cristalino, poços, salinidade, adutora) são calculados sobre a área do município. A coluna `loc` de `dados/comunidades_vulnerabilidade_rn.csv` indica o tipo de localização. Com coordenadas de campo, basta substituir o ponto e recalcular.
+
+## Versão 7 (11/12/2026)
+
+### Matriz Interinstitucional de 11/12/2026
+- 95 linhas de subação, R$ 1.769.540.345,35 (antes: 93 e R$ 1.913.484.870,07).
+- Saíram A2.27 a A2.32 da versão de 06/12 (adutoras Pendências–Macau e Apodi–Mossoró, São José do Seridó, São João do Sabugi, Natal e reúso). Entraram as novas A2.27 (perfuratriz em Caraúbas), A2.28 (plano de abastecimento emergencial), A2.29 (melhoria do sistema de Parelhas) e A2.30 (norma da ARSEP), além de nove linhas sem código na planilha (Bioágua, poços estratégicos, capacitação, fiscalização ambiental, suplementação do rebanho, cestas do MDS), identificadas como `L` + número da linha.
+- A2.6 passou de 3.000 para 500 poços; A2.15 de 300 para 100 dessalinizadores. R7 passou a ter uma subação (L73).
+- Cobertura estrutural refeita (`cruz4`): Parelhas passa a B (A2.29); São João do Sabugi passa a C; Guamaré, Macau e Mossoró voltam a A; Natal passa a D.
+
+### Nova aba: Ranking de urgência (`#urgencia`)
+- Índice de Urgência Municipal (IUM) = 100 × (0,30 situação oficial + 0,20 ameaça climática + 0,15 fragilidade do meio físico + 0,15 pessoas expostas + 0,20 lacuna de resposta). Classes: máxima ≥ 65, alta 52–65, moderada 38–52, baixa < 38. Robustez a pesos iguais: Spearman 0,99.
+- Gráficos: barras empilhadas por dimensão, mapa por classe, histograma, dispersão IUM × lacuna, órgãos executores por prioridade e atividades por situação do recurso.
+- Ficha do município: perfil das cinco dimensões, indicadores, atividades a executar com prioridade, órgão responsável e subações da matriz com valor e situação do recurso.
+- Arquivos: `dados/ranking_urgencia_municipios.csv`, `dados/plano_atividades_municipios.csv`, `downloads/plano_elnino_rn_urgencia.pdf` e `.xlsx` (pesos editáveis).
+
+## Versão 8 (11/12/2026, tarde)
+- Matriz: 2ª revisão de 11/12/2026, com 93 linhas e R$ 1.776.198.557,43. Saíram três subações da SESAP/CEREST; entrou a distribuição de feno a preço subsidiado (EMPARN/EMATER); A58.1 passou a R$ 6,1 milhões e 8 municípios; A42.1 ganhou recurso estadual empenhado; cestas do MDS subiram a R$ 12,4 milhões; quatro subações mudaram de nível. Linhas sem código mantêm o identificador da 1ª revisão (pelo texto).
+- Plano de Ação (versão 2): nova seção "Risco por mesorregião" na aba Plano de ação, com a Tabela 18 (probabilidade × impacto e Índice de Risco Regional) e as ações prioritárias das Tabelas 24 a 27 ligadas às subações da matriz. Na ficha do ranking de urgência, as subações priorizadas para a mesorregião do município aparecem marcadas.
+- Caderno do ranking em PDF: corrigida a sobreposição da tabela (a classe da tabela coincidia com a classe do título da capa, posicionada de forma absoluta) e o gráfico passou a ser dividido em blocos que não atravessam páginas.
+
+## Versão 9 (13/12/2026)
+- **Matriz:** passa a ser lida só da aba "Cópia de Matriz_Original" (as demais abas são desconsideradas). São 84 subações e R$ 529.770.215,91, somados linha a linha. Saíram as grandes obras de adução (Projeto Seridó Norte e Sul, Sistema Adutor do Agreste, Costa Branca, Ramal do Apodi, canal do Pataxó e comboios de perfuração). A 1ª etapa do Projeto Seridó continua contada como obra em execução, fora da matriz.
+- **Aba Orçamento (`#orcamento`):** soma as cinco fontes (caixa, estadual empenhado, federal garantido, estadual a buscar e federal a buscar), R$ 132,6 milhões em 41 subações. Mostra o desembolso mensal na meta de 3 meses (ou nos prazos da matriz), a execução acumulada, a distribuição por fonte, eixo e órgão, e a tabela das subações.
+- **Plano de ação:** nova seção "Poços previstos na matriz", com filtro por órgão (SAPE, SEDRAF e SEMARH) e os municípios onde perfurar rende mais; e "Prazos de execução", com as faixas de prazo marcadas na matriz (uma subação pode ter mais de uma), por eixo e por órgão.
+- **Aba Escolas (`#escolas`):** 112 escolas estaduais em alerta hídrico (levantamento da SEEC, Censo Escolar 2025). Inclui mapa, ranking de impacto hídrico, ficha com o que cada escola tem e o que falta, e as 24 subações propostas pela SEEC (identificadas como "SEEC-", porque os códigos A54 a A57 da matriz online pertencem a outros órgãos).
+- **Dados novos:** `dados/escolas_alerta_hidrico_rn.csv` e `dados/acoes_propostas_seec.csv`. PDFs e planilhas foram gerados de novo.

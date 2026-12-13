@@ -1,0 +1,168 @@
+cod_ibge,municipio,pct_raso,pct_baixa_infiltracao,pct_profundo,pct_outros,pct_raso_ou_baixa_infiltracao,solo_predominante,pct_solo_predominante
+2400109,Acari,81.9,18.1,0.0,0.0,100.0,Luvissolo Crômico,53.6
+2400307,Afonso Bezerra,49.3,18.4,30.6,1.7,67.7,Cambissolo Háplico,56.9
+2400505,Alexandria,26.6,9.0,64.4,0.0,35.6,Argissolo Vermelho,69.8
+2400604,Almino Afonso,28.0,0.0,72.0,0.0,28.0,Argissolo Vermelho,72.0
+2400703,Alto do Rodrigues,20.5,0.0,68.2,11.3,20.5,Cambissolo Háplico,88.7
+2400802,Angicos,21.2,67.4,11.4,0.0,88.6,Planossolo Nátrico,39.8
+2400901,Antônio Martins,39.7,14.4,45.9,0.0,54.1,Argissolo Vermelho,47.3
+2401008,Apodi,23.1,0.5,67.9,8.5,23.6,Cambissolo Háplico,28.0
+2401107,Areia Branca,0.0,0.0,86.1,13.9,0.0,Latossolo Vermelho-Amarelo,43.1
+2401206,Arês,0.0,0.0,92.8,7.2,0.0,Latossolo Amarelo,45.9
+2400208,Açu,29.8,8.5,52.3,9.3,38.3,Latossolo Vermelho-Amarelo,32.2
+2401453,Baraúna,3.7,0.0,96.3,0.0,3.7,Cambissolo Háplico,94.7
+2401503,Barcelona,22.7,53.4,23.8,0.0,76.2,Luvissolo Crômico,53.4
+2401404,Baía Formosa,0.0,0.0,69.8,30.2,0.0,Neossolo Quartzarênico,44.7
+2401602,Bento Fernandes,6.6,85.2,8.1,0.0,91.9,Planossolo Háplico,85.2
+2401651,Bodó,60.1,19.6,20.2,0.0,79.8,Neossolo Litólico,60.1
+2401701,Bom Jesus,0.0,0.0,100.0,0.0,0.0,Argissolo Amarelo,63.0
+2401800,Brejinho,0.0,99.9,0.1,0.0,99.9,Planossolo Háplico,99.9
+2402006,Caicó,32.7,62.2,5.0,0.0,95.0,Luvissolo Crômico,74.9
+2401859,Caiçara do Norte,11.7,0.0,88.3,0.0,11.7,Neossolo Quartzarênico,88.3
+2401909,Caiçara do Rio do Vento,35.9,64.1,0.0,0.0,100.0,Planossolo Háplico,64.1
+2401305,Campo Grande,11.5,86.1,2.5,0.0,97.5,Luvissolo Crômico,78.8
+2402105,Campo Redondo,53.3,2.1,44.5,0.0,55.5,Neossolo Litólico,53.3
+2402204,Canguaretama,0.0,0.0,80.3,19.7,0.0,Neossolo Quartzarênico,24.1
+2402303,Caraúbas,10.3,8.8,80.5,0.4,19.1,Neossolo Regolítico,38.9
+2402501,Carnaubais,0.0,0.0,72.5,27.5,0.0,Latossolo Vermelho-Amarelo,72.5
+2402402,Carnaúba dos Dantas,80.4,19.6,0.0,0.0,100.0,Neossolo Litólico,79.7
+2402600,Ceará-Mirim,0.0,1.1,82.3,16.7,1.1,Latossolo Amarelo,56.9
+2402709,Cerro Corá,64.7,25.5,9.7,0.0,90.3,Neossolo Litólico,64.7
+2402808,Coronel Ezequiel,83.5,0.0,16.5,0.0,83.5,Neossolo Litólico,83.5
+2402907,Coronel João Pessoa,0.0,0.0,100.0,0.0,0.0,Argissolo Vermelho-Amarelo,89.1
+2403004,Cruzeta,79.7,8.9,11.4,0.0,88.6,Luvissolo Crômico,78.5
+2403103,Currais Novos,92.8,6.7,0.5,0.0,99.5,Neossolo Litólico,92.7
+2403202,Doutor Severiano,2.1,0.0,97.9,0.0,2.1,Argissolo Vermelho-Amarelo,62.7
+2403301,Encanto,83.0,0.0,17.0,0.0,83.0,Argissolo Vermelho,71.3
+2403400,Equador,84.2,0.0,15.8,0.0,84.2,Neossolo Litólico,84.2
+2403509,Espírito Santo,0.0,31.8,64.9,3.3,31.8,Planossolo Háplico,31.8
+2403608,Extremoz,0.0,0.0,77.1,22.9,0.0,Neossolo Quartzarênico,27.4
+2403707,Felipe Guerra,76.8,2.2,13.9,7.2,78.9,Cambissolo Háplico,48.4
+2403756,Fernando Pedroza,36.9,63.1,0.0,0.0,100.0,Planossolo Nátrico,56.5
+2403806,Florânia,96.6,1.4,2.0,0.0,98.0,Luvissolo Crômico,55.1
+2403905,Francisco Dantas,59.8,37.0,3.2,0.0,96.8,Argissolo Vermelho,42.0
+2404002,Frutuoso Gomes,50.1,0.0,49.9,0.0,50.1,Argissolo Vermelho,49.9
+2404101,Galinhos,3.7,0.0,79.3,17.0,3.7,Neossolo Quartzarênico,79.3
+2404200,Goianinha,0.0,0.5,75.8,23.7,0.5,Latossolo Amarelo,44.2
+2404309,Governador Dix-Sept Rosado,81.6,5.1,13.3,0.0,86.7,Cambissolo Háplico,64.1
+2404408,Grossos,0.0,0.0,74.7,25.3,0.0,Latossolo Amarelo,52.6
+2404507,Guamaré,0.1,0.0,82.6,17.3,0.1,Neossolo Quartzarênico,80.2
+2404606,Ielmo Marinho,0.0,33.3,62.4,4.3,33.3,Argissolo Vermelho,48.1
+2404705,Ipanguaçu,20.7,17.3,29.9,32.1,38.0,Neossolo Flúvico,32.1
+2404804,Ipueira,2.4,97.6,0.0,0.0,100.0,Luvissolo Crômico,97.6
+2404853,Itajá,40.8,52.5,0.0,6.7,93.3,Luvissolo Crômico,52.5
+2404903,Itaú,41.3,34.2,24.5,0.0,75.5,Neossolo Litólico,41.3
+2405108,Jandaíra,99.1,0.0,0.9,0.0,99.1,Cambissolo Háplico,99.1
+2405207,Janduís,57.3,40.8,1.9,0.0,98.1,Argissolo Vermelho,55.2
+2405306,Januário Cicco,0.0,24.3,75.7,0.0,24.3,Argissolo Amarelo,72.8
+2405405,Japi,42.6,57.4,0.0,0.0,100.0,Planossolo Háplico,57.4
+2405504,Jardim de Angicos,15.7,65.9,18.4,0.0,81.6,Planossolo Háplico,65.9
+2405603,Jardim de Piranhas,3.3,86.0,0.0,10.6,89.4,Luvissolo Crômico,89.3
+2405702,Jardim do Seridó,0.0,100.0,0.0,0.0,100.0,Luvissolo Crômico,100.0
+2405009,Jaçanã,28.5,0.0,71.5,0.0,28.5,Latossolo Amarelo,62.7
+2406007,José da Penha,0.0,80.8,19.2,0.0,80.8,Luvissolo Crômico,80.8
+2405801,João Câmara,22.3,22.9,54.7,0.0,45.3,Neossolo Quartzarênico,42.4
+2405900,João Dias,56.8,0.0,43.2,0.0,56.8,Neossolo Litólico,56.5
+2406106,Jucurutu,50.7,46.4,1.1,1.8,97.2,Neossolo Litólico,50.7
+2406155,Jundiá,0.0,64.8,35.2,0.0,64.8,Planossolo Háplico,64.8
+2406502,Lagoa Nova,20.6,0.0,79.4,0.0,20.6,Latossolo Amarelo,79.4
+2406601,Lagoa Salgada,0.0,40.6,59.4,0.0,40.6,Argissolo Amarelo,58.9
+2406205,Lagoa d'Anta,0.0,100.0,0.0,0.0,100.0,Planossolo Háplico,100.0
+2406304,Lagoa de Pedras,0.0,88.4,11.6,0.0,88.4,Planossolo Háplico,88.4
+2406403,Lagoa de Velhos,0.9,20.4,78.8,0.0,21.2,Latossolo Amarelo,65.9
+2406700,Lajes,40.9,53.6,5.5,0.0,94.5,Planossolo Háplico,46.4
+2406809,Lajes Pintadas,63.8,27.9,8.3,0.0,91.7,Neossolo Litólico,63.8
+2406908,Lucrécia,29.6,0.0,70.4,0.0,29.6,Argissolo Vermelho,70.4
+2407005,Luís Gomes,0.0,18.5,81.5,0.0,18.5,Argissolo Vermelho-Amarelo,69.3
+2407203,Macau,7.9,1.1,61.0,29.9,9.0,Neossolo Quartzarênico,45.2
+2407104,Macaíba,0.0,0.0,98.5,1.5,0.0,Argissolo Amarelo,50.5
+2407252,Major Sales,0.0,90.9,9.1,0.0,90.9,Luvissolo Crômico,90.9
+2407302,Marcelino Vieira,58.9,31.5,9.5,0.0,90.5,Argissolo Vermelho,61.0
+2407401,Martins,66.4,0.0,33.6,0.0,66.4,Neossolo Litólico,66.3
+2407500,Maxaranguape,0.0,0.0,91.4,8.6,0.0,Neossolo Quartzarênico,66.1
+2407609,Messias Targino,77.4,22.6,0.0,0.0,100.0,Argissolo Vermelho,75.5
+2407708,Montanhas,0.0,46.7,53.3,0.0,46.7,Argissolo Vermelho,48.0
+2407807,Monte Alegre,0.0,18.8,76.3,4.9,18.8,Argissolo Amarelo,61.5
+2407906,Monte das Gameleiras,72.8,26.1,1.2,0.0,98.8,Neossolo Litólico,68.6
+2408003,Mossoró,20.4,5.5,57.3,16.8,25.9,Cambissolo Háplico,39.7
+2408102,Natal,0.0,0.0,21.1,78.9,0.0,Dunas,39.8
+2408300,Nova Cruz,0.0,78.5,21.5,0.0,78.5,Planossolo Háplico,78.5
+2408201,Nísia Floresta,0.0,0.0,56.7,43.3,0.0,Dunas,31.4
+2408409,Olho d'Água do Borges,0.4,0.0,99.6,0.0,0.4,Argissolo Vermelho,71.6
+2408508,Ouro Branco,2.3,97.7,0.0,0.0,100.0,Luvissolo Crômico,97.7
+2408607,Paraná,11.0,89.0,0.0,0.0,100.0,Luvissolo Crômico,89.0
+2408805,Parazinho,53.1,0.0,46.9,0.0,53.1,Cambissolo Háplico,46.9
+2408706,Paraú,3.8,95.3,1.0,0.0,99.0,Luvissolo Crômico,50.9
+2408904,Parelhas,73.5,26.5,0.0,0.0,100.0,Neossolo Litólico,73.5
+2403251,Parnamirim,0.0,0.0,78.5,21.5,0.0,Latossolo Amarelo,67.0
+2409100,Passa e Fica,3.6,96.4,0.0,0.0,100.0,Planossolo Háplico,96.4
+2409209,Passagem,0.0,100.0,0.0,0.0,100.0,Planossolo Háplico,100.0
+2409308,Patu,50.5,1.6,47.9,0.0,52.1,Argissolo Vermelho,57.8
+2409407,Pau dos Ferros,76.8,23.2,0.0,0.0,100.0,Argissolo Vermelho,76.8
+2409506,Pedra Grande,0.0,0.0,100.0,0.0,0.0,Argissolo Vermelho,87.9
+2409605,Pedra Preta,48.5,20.8,30.8,0.0,69.2,Argissolo Vermelho,30.8
+2409704,Pedro Avelino,35.3,28.3,36.4,0.0,63.6,Argissolo Vermelho,34.3
+2409803,Pedro Velho,0.0,1.4,91.5,7.1,1.4,Argissolo Vermelho,36.8
+2409902,Pendências,29.3,8.4,50.2,12.1,37.7,Cambissolo Háplico,59.6
+2410009,Pilões,0.0,0.0,100.0,0.0,0.0,Argissolo Vermelho,100.0
+2410207,Portalegre,61.0,0.9,38.1,0.0,61.9,Neossolo Litólico,61.0
+2410256,Porto do Mangue,0.0,0.0,75.7,24.3,0.0,Latossolo Vermelho-Amarelo,59.6
+2410108,Poço Branco,0.0,32.0,68.0,0.0,32.0,Argissolo Vermelho-Amarelo,38.8
+2410405,Pureza,0.0,0.9,95.8,3.3,0.9,Neossolo Quartzarênico,76.6
+2410504,Rafael Fernandes,99.8,0.2,0.0,0.0,100.0,Argissolo Vermelho,99.4
+2410603,Rafael Godeiro,1.1,0.0,98.9,0.0,1.1,Argissolo Vermelho,98.9
+2410702,Riacho da Cruz,15.2,34.8,50.0,0.0,50.0,Argissolo Vermelho,50.0
+2410801,Riacho de Santana,2.2,62.0,35.8,0.0,64.2,Luvissolo Crômico,62.0
+2410900,Riachuelo,23.0,75.4,1.6,0.0,98.4,Planossolo Háplico,74.8
+2408953,Rio do Fogo,0.0,0.0,93.1,6.9,0.0,Neossolo Quartzarênico,84.7
+2411007,Rodolfo Fernandes,10.1,81.7,8.3,0.0,91.7,Luvissolo Crômico,81.7
+2411106,Ruy Barbosa,81.1,15.1,3.8,0.0,96.2,Neossolo Litólico,81.1
+2411205,Santa Cruz,36.8,63.2,0.0,0.0,100.0,Luvissolo Crômico,53.1
+2409332,Santa Maria,0.0,88.2,11.8,0.0,88.2,Planossolo Háplico,88.2
+2411403,Santana do Matos,49.9,46.8,3.3,0.0,96.7,Neossolo Litólico,49.9
+2411429,Santana do Seridó,25.9,55.4,18.7,0.0,81.3,Luvissolo Crômico,55.4
+2411502,Santo Antônio,0.0,100.0,0.0,0.0,100.0,Planossolo Háplico,100.0
+2413102,Senador Elói de Souza,0.0,10.3,89.7,0.0,10.3,Argissolo Amarelo,49.9
+2413201,Senador Georgino Avelino,0.0,0.0,28.0,72.0,0.0,Dunas,37.9
+2410306,Serra Caiada,4.1,32.7,63.1,0.0,36.9,Argissolo Amarelo,55.9
+2413409,Serra Negra do Norte,16.2,83.5,0.0,0.3,99.7,Luvissolo Crômico,83.5
+2413300,Serra de São Bento,50.5,11.7,37.7,0.0,62.3,Neossolo Litólico,48.6
+2413359,Serra do Mel,0.0,0.0,100.0,0.0,0.0,Latossolo Vermelho-Amarelo,99.6
+2413508,Serrinha,0.0,100.0,0.0,0.0,100.0,Planossolo Háplico,100.0
+2413557,Serrinha dos Pintos,48.9,35.5,15.6,0.0,84.4,Neossolo Litólico,40.3
+2413607,Severiano Melo,33.6,13.8,52.6,0.0,47.4,Argissolo Vermelho,51.5
+2411601,São Bento do Norte,11.7,0.0,88.3,0.0,11.7,Neossolo Quartzarênico,51.6
+2411700,São Bento do Trairi,43.8,56.2,0.0,0.0,100.0,Luvissolo Crômico,49.6
+2411809,São Fernando,43.3,56.7,0.0,0.0,100.0,Luvissolo Crômico,69.5
+2411908,São Francisco do Oeste,91.8,8.2,0.0,0.0,100.0,Argissolo Vermelho,86.1
+2412005,São Gonçalo do Amarante,0.0,0.0,80.7,19.3,0.0,Latossolo Amarelo,39.3
+2412203,São José de Mipibu,0.0,2.9,90.5,6.7,2.9,Latossolo Amarelo,51.2
+2412302,São José do Campestre,19.4,63.3,17.4,0.0,82.6,Planossolo Háplico,63.3
+2412401,São José do Seridó,37.0,48.3,14.7,0.0,85.3,Luvissolo Crômico,80.9
+2412104,São João do Sabugi,1.6,98.4,0.0,0.0,100.0,Luvissolo Crômico,98.4
+2412500,São Miguel,0.1,0.0,99.9,0.0,0.1,Argissolo Vermelho-Amarelo,50.7
+2412559,São Miguel do Gostoso,0.0,0.0,100.0,0.0,0.0,Neossolo Quartzarênico,75.6
+2412609,São Paulo do Potengi,0.0,6.0,94.0,0.0,6.0,Latossolo Amarelo,35.6
+2412708,São Pedro,0.0,23.9,76.1,0.0,23.9,Argissolo Vermelho,33.2
+2412807,São Rafael,43.7,56.3,0.0,0.0,100.0,Luvissolo Crômico,56.3
+2412906,São Tomé,62.9,37.1,0.1,0.0,99.9,Neossolo Litólico,62.9
+2413003,São Vicente,86.4,0.0,13.6,0.0,86.4,Luvissolo Crômico,54.9
+2413706,Sítio Novo,46.5,10.3,43.2,0.0,56.8,Neossolo Litólico,46.5
+2413805,Taboleiro Grande,10.4,67.0,22.6,0.0,77.4,Luvissolo Crômico,67.0
+2413904,Taipu,0.0,23.2,74.3,2.5,23.2,Latossolo Amarelo,39.2
+2414001,Tangará,13.4,72.6,14.0,0.0,86.0,Luvissolo Crômico,52.8
+2414100,Tenente Ananias,27.4,72.6,0.0,0.0,100.0,Luvissolo Crômico,72.6
+2414159,Tenente Laurentino Cruz,53.6,0.0,46.4,0.0,53.6,Latossolo Amarelo,46.4
+2411056,Tibau,0.0,0.0,89.8,10.2,0.0,Latossolo Amarelo,86.9
+2414209,Tibau do Sul,0.0,0.0,73.5,26.5,0.0,Neossolo Quartzarênico,40.1
+2414308,Timbaúba dos Batistas,0.0,100.0,0.0,0.0,100.0,Luvissolo Crômico,100.0
+2414407,Touros,0.0,1.1,97.5,1.4,1.1,Neossolo Quartzarênico,92.1
+2414456,Triunfo Potiguar,39.0,59.8,1.2,0.0,98.8,Luvissolo Crômico,56.1
+2414506,Umarizal,3.5,0.0,96.5,0.0,3.5,Argissolo Vermelho,94.4
+2414605,Upanema,34.7,21.9,41.6,1.8,56.6,Latossolo Vermelho-Amarelo,39.3
+2414753,Venha-Ver,0.0,0.0,100.0,0.0,0.0,Argissolo Vermelho-Amarelo,51.4
+2414803,Vera Cruz,0.0,0.0,100.0,0.0,0.0,Latossolo Amarelo,51.9
+2415008,Vila Flor,0.0,0.0,99.9,0.1,0.0,Neossolo Quartzarênico,61.4
+2414902,Viçosa,20.2,0.0,79.8,0.0,20.2,Argissolo Vermelho,79.8
+2414704,Várzea,0.0,66.7,33.3,0.0,66.7,Planossolo Háplico,66.7
+2400406,Água Nova,49.0,35.7,15.3,0.0,84.7,Luvissolo Crômico,35.7

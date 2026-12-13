@@ -1,0 +1,168 @@
+cod_ibge,municipio,mesorregiao,microrregiao,chuva_mm_ano,cv_chuva,etp_mm_ano,indice_aridez,deficit_mm_ano,declividade_graus,classe_aridez,rank_deficit,rank_mais_seco
+2400109,Acari,Central Potiguar,Seridó Oriental,547.0,0.338,1599.0,0.34,1112.0,6.38,Semiárido,1,12
+2400307,Afonso Bezerra,Central Potiguar,Angicos,574.0,0.363,1585.0,0.363,1068.0,1.59,Semiárido,19,22
+2400505,Alexandria,Oeste Potiguar,Pau dos Ferros,820.0,0.274,1571.0,0.53,837.0,5.62,Subúmido seco,109,117
+2400604,Almino Afonso,Oeste Potiguar,Umarizal,844.0,0.288,1568.0,0.552,822.0,6.45,Subúmido seco,118,132
+2400703,Alto do Rodrigues,Oeste Potiguar,Vale do Açu,619.0,0.359,1624.0,0.381,1074.0,1.15,Semiárido,13,40
+2400802,Angicos,Central Potiguar,Angicos,519.0,0.369,1580.0,0.33,1103.0,1.9,Semiárido,3,7
+2400901,Antônio Martins,Oeste Potiguar,Umarizal,805.0,0.286,1566.0,0.54,829.0,5.4,Subúmido seco,115,111
+2401008,Apodi,Oeste Potiguar,Chapada do Apodi,691.0,0.32,1608.0,0.446,969.0,1.51,Semiárido,53,74
+2401107,Areia Branca,Oeste Potiguar,Mossoró,619.0,0.382,1697.0,0.408,1087.0,1.65,Semiárido,6,41
+2401206,Arez,Leste Potiguar,Litoral Sul,1183.0,0.254,1491.0,0.831,515.0,2.83,Úmido/subúmido,159,159
+2400208,Assú,Oeste Potiguar,Vale do Açu,621.0,0.365,1643.0,0.412,1057.0,1.71,Semiárido,21,42
+2401453,Baraúna,Oeste Potiguar,Mossoró,715.0,0.342,1615.0,0.488,965.0,0.61,Semiárido,56,84
+2401503,Barcelona,Agreste Potiguar,Borborema Potiguar,575.0,0.295,1407.0,0.377,910.0,4.71,Semiárido,83,23
+2401404,Baía Formosa,Leste Potiguar,Litoral Sul,1257.0,0.267,1517.0,0.929,451.0,2.6,Úmido/subúmido,167,163
+2401602,Bento Fernandes,Agreste Potiguar,Baixa Verde,724.0,0.283,1410.0,0.483,796.0,2.29,Semiárido,127,91
+2401651,Bodó,Central Potiguar,Serra de Santana,555.0,0.353,1466.0,0.357,999.0,8.5,Semiárido,44,18
+2401701,Bom Jesus,Agreste Potiguar,Agreste Potiguar,716.0,0.259,1414.0,0.528,724.0,1.83,Subúmido seco,134,85
+2401800,Brejinho,Agreste Potiguar,Agreste Potiguar,809.0,0.248,1450.0,0.659,614.0,2.21,Úmido/subúmido,145,113
+2402006,Caicó,Central Potiguar,Seridó Ocidental,638.0,0.331,1614.0,0.431,1018.0,4.12,Semiárido,34,50
+2401859,Caiçara do Norte,Central Potiguar,Macau,654.0,0.327,1531.0,0.358,1020.0,0.92,Semiárido,32,53
+2401909,Caiçara do Rio do Vento,Central Potiguar,Angicos,636.0,0.312,1409.0,0.352,947.0,5.96,Semiárido,67,48
+2401305,Campo Grande,Oeste Potiguar,Médio Oeste,709.0,0.334,1614.0,0.478,956.0,3.38,Semiárido,60,81
+2402105,Campo Redondo,Agreste Potiguar,Borborema Potiguar,530.0,0.304,1405.0,0.424,865.0,5.91,Semiárido,104,9
+2402204,Canguaretama,Leste Potiguar,Litoral Sul,1132.0,0.255,1502.0,0.859,489.0,2.19,Úmido/subúmido,164,158
+2402303,Caraúbas,Oeste Potiguar,Chapada do Apodi,668.0,0.316,1610.0,0.45,968.0,2.01,Semiárido,55,60
+2402501,Carnaubais,Oeste Potiguar,Vale do Açu,617.0,0.364,1648.0,0.397,1072.0,1.3,Semiárido,14,38
+2402402,Carnaúba dos Dantas,Central Potiguar,Seridó Oriental,505.0,0.331,1532.0,0.329,1071.0,9.75,Semiárido,15,6
+2402600,Ceará-Mirim,Leste Potiguar,Macaíba,1106.0,0.263,1494.0,0.776,583.0,1.72,Úmido/subúmido,150,157
+2402709,Cerro Corá,Central Potiguar,Serra de Santana,534.0,0.351,1399.0,0.379,925.0,7.29,Semiárido,76,10
+2402808,Coronel Ezequiel,Agreste Potiguar,Borborema Potiguar,525.0,0.294,1391.0,0.423,851.0,8.82,Semiárido,107,8
+2402907,Coronel João Pessoa,Oeste Potiguar,Serra de São Miguel,824.0,0.258,1509.0,0.564,822.0,10.81,Subúmido seco,119,122
+2403004,Cruzeta,Central Potiguar,Seridó Oriental,599.0,0.335,1613.0,0.398,1063.0,4.02,Semiárido,20,31
+2403103,Currais Novos,Central Potiguar,Seridó Oriental,491.0,0.335,1504.0,0.362,1016.0,5.45,Semiárido,37,3
+2403202,Doutor Severiano,Oeste Potiguar,Serra de São Miguel,840.0,0.266,1508.0,0.574,814.0,9.88,Subúmido seco,121,129
+2403301,Encanto,Oeste Potiguar,Serra de São Miguel,837.0,0.262,1586.0,0.513,895.0,7.13,Subúmido seco,90,127
+2403400,Equador,Central Potiguar,Seridó Oriental,553.0,0.311,1428.0,0.321,995.0,8.37,Semiárido,46,17
+2403509,Espírito Santo,Leste Potiguar,Litoral Sul,868.0,0.248,1472.0,0.711,577.0,3.25,Úmido/subúmido,151,138
+2403608,Extremoz,Leste Potiguar,Natal,1257.0,0.26,1504.0,0.869,523.0,2.22,Úmido/subúmido,157,162
+2403707,Felipe Guerra,Oeste Potiguar,Chapada do Apodi,631.0,0.316,1613.0,0.441,992.0,1.07,Semiárido,48,46
+2403756,Fernando Pedroza,Central Potiguar,Angicos,454.0,0.372,1513.0,0.298,1094.0,4.83,Semiárido,5,1
+2403806,Florânia,Central Potiguar,Serra de Santana,635.0,0.337,1571.0,0.428,1009.0,6.88,Semiárido,41,47
+2403905,Francisco Dantas,Oeste Potiguar,Pau dos Ferros,774.0,0.281,1586.0,0.511,875.0,5.14,Subúmido seco,99,99
+2404002,Frutuoso Gomes,Oeste Potiguar,Umarizal,843.0,0.291,1562.0,0.555,812.0,6.77,Subúmido seco,123,131
+2404101,Galinhos,Central Potiguar,Macau,623.0,0.354,1562.0,0.372,1027.0,0.69,Semiárido,30,44
+2404200,Goianinha,Leste Potiguar,Litoral Sul,1069.0,0.247,1503.0,0.795,536.0,2.26,Úmido/subúmido,154,153
+2404309,Governador Dix-Sept Rosado,Oeste Potiguar,Chapada do Apodi,679.0,0.333,1624.0,0.446,1004.0,0.79,Semiárido,43,67
+2404408,Grossos,Oeste Potiguar,Mossoró,670.0,0.381,1740.0,0.419,1105.0,0.93,Semiárido,2,61
+2404507,Guamaré,Central Potiguar,Macau,573.0,0.371,1597.0,0.395,1029.0,0.94,Semiárido,29,21
+2404606,Ielmo Marinho,Agreste Potiguar,Agreste Potiguar,876.0,0.268,1446.0,0.699,594.0,2.69,Úmido/subúmido,148,139
+2404705,Ipanguaçu,Oeste Potiguar,Vale do Açu,636.0,0.366,1631.0,0.386,1076.0,1.73,Semiárido,11,49
+2404804,Ipueira,Central Potiguar,Seridó Ocidental,692.0,0.335,1615.0,0.44,990.0,2.73,Semiárido,51,75
+2404853,Itajá,Oeste Potiguar,Vale do Açu,676.0,0.361,1637.0,0.389,1080.0,2.26,Semiárido,7,63
+2404903,Itaú,Oeste Potiguar,Pau dos Ferros,709.0,0.319,1615.0,0.445,963.0,2.88,Semiárido,59,82
+2405108,Jandaíra,Agreste Potiguar,Baixa Verde,579.0,0.342,1492.0,0.315,1051.0,0.86,Semiárido,22,25
+2405207,Janduís,Oeste Potiguar,Médio Oeste,711.0,0.307,1611.0,0.463,948.0,2.01,Semiárido,66,83
+2405306,Januário Cicco,Agreste Potiguar,Agreste Potiguar,721.0,0.256,1422.0,0.445,824.0,2.0,Semiárido,117,89
+2405405,Japi,Agreste Potiguar,Borborema Potiguar,677.0,0.268,1401.0,0.35,936.0,7.19,Semiárido,73,65
+2405504,Jardim de Angicos,Central Potiguar,Angicos,569.0,0.32,1419.0,0.363,940.0,2.38,Semiárido,72,20
+2405603,Jardim de Piranhas,Central Potiguar,Seridó Ocidental,688.0,0.317,1630.0,0.429,1015.0,2.1,Semiárido,38,72
+2405702,Jardim do Seridó,Central Potiguar,Seridó Oriental,592.0,0.342,1624.0,0.384,1076.0,2.55,Semiárido,10,30
+2405009,Jaçanã,Agreste Potiguar,Borborema Potiguar,504.0,0.296,1363.0,0.444,811.0,4.37,Semiárido,124,5
+2406007,José da Penha,Oeste Potiguar,Pau dos Ferros,848.0,0.266,1582.0,0.519,879.0,5.76,Subúmido seco,97,134
+2405801,João Câmara,Agreste Potiguar,Baixa Verde,664.0,0.295,1426.0,0.387,915.0,1.7,Semiárido,81,58
+2405900,João Dias,Oeste Potiguar,Umarizal,825.0,0.282,1517.0,0.605,744.0,11.11,Subúmido seco,129,123
+2406106,Jucurutu,Oeste Potiguar,Vale do Açu,685.0,0.345,1620.0,0.471,994.0,6.66,Semiárido,47,71
+2406155,Jundiá,Agreste Potiguar,Agreste Potiguar,853.0,0.249,1460.0,0.686,594.0,2.93,Úmido/subúmido,149,137
+2406502,Lagoa Nova,Central Potiguar,Serra de Santana,553.0,0.346,1407.0,0.446,873.0,3.85,Semiárido,101,16
+2406601,Lagoa Salgada,Agreste Potiguar,Agreste Potiguar,823.0,0.251,1437.0,0.534,727.0,2.25,Subúmido seco,132,120
+2406205,Lagoa d'Anta,Agreste Potiguar,Agreste Potiguar,796.0,0.262,1432.0,0.379,917.0,1.88,Semiárido,80,107
+2406304,Lagoa de Pedras,Agreste Potiguar,Agreste Potiguar,790.0,0.25,1446.0,0.581,684.0,1.85,Subúmido seco,139,106
+2406403,Lagoa de Velhos,Agreste Potiguar,Borborema Potiguar,646.0,0.286,1408.0,0.382,901.0,2.19,Semiárido,87,52
+2406700,Lajes,Central Potiguar,Angicos,456.0,0.35,1441.0,0.314,1020.0,4.66,Semiárido,33,2
+2406809,Lajes Pintadas,Agreste Potiguar,Borborema Potiguar,600.0,0.304,1392.0,0.393,888.0,7.56,Semiárido,93,33
+2406908,Lucrécia,Oeste Potiguar,Umarizal,877.0,0.293,1573.0,0.534,837.0,7.51,Subúmido seco,110,140
+2407005,Luís Gomes,Oeste Potiguar,Serra de São Miguel,849.0,0.253,1521.0,0.556,829.0,11.08,Subúmido seco,114,136
+2407203,Macau,Central Potiguar,Macau,562.0,0.375,1625.0,0.373,1078.0,0.95,Semiárido,8,19
+2407104,Macaíba,Leste Potiguar,Macaíba,981.0,0.253,1474.0,0.733,575.0,1.97,Úmido/subúmido,152,151
+2407252,Major Sales,Oeste Potiguar,Serra de São Miguel,844.0,0.258,1578.0,0.509,888.0,3.84,Subúmido seco,92,133
+2407302,Marcelino Vieira,Oeste Potiguar,Pau dos Ferros,822.0,0.276,1603.0,0.503,896.0,4.08,Subúmido seco,88,119
+2407401,Martins,Oeste Potiguar,Umarizal,944.0,0.296,1517.0,0.613,741.0,11.32,Subúmido seco,130,148
+2407500,Maxaranguape,Leste Potiguar,Litoral Nordeste,1083.0,0.263,1507.0,0.716,637.0,1.98,Úmido/subúmido,144,154
+2407609,Messias Targino,Oeste Potiguar,Médio Oeste,726.0,0.3,1607.0,0.468,942.0,2.0,Semiárido,70,92
+2407708,Montanhas,Leste Potiguar,Litoral Sul,896.0,0.257,1457.0,0.701,562.0,3.23,Úmido/subúmido,153,142
+2407807,Monte Alegre,Agreste Potiguar,Agreste Potiguar,912.0,0.244,1461.0,0.682,602.0,2.56,Úmido/subúmido,147,144
+2407906,Monte das Gameleiras,Agreste Potiguar,Borborema Potiguar,708.0,0.269,1395.0,0.371,906.0,10.04,Semiárido,86,80
+2408003,Mossoró,Oeste Potiguar,Mossoró,683.0,0.359,1669.0,0.433,1045.0,0.98,Semiárido,25,69
+2408102,Natal,Leste Potiguar,Natal,1250.0,0.257,1506.0,0.9,496.0,2.94,Úmido/subúmido,162,161
+2408300,Nova Cruz,Agreste Potiguar,Agreste Potiguar,789.0,0.252,1439.0,0.547,709.0,2.25,Subúmido seco,137,104
+2408201,Nísia Floresta,Leste Potiguar,Macaíba,1311.0,0.249,1496.0,0.884,491.0,2.71,Úmido/subúmido,163,165
+2408409,Olho d'Água do Borges,Oeste Potiguar,Umarizal,754.0,0.293,1608.0,0.468,932.0,2.2,Semiárido,75,95
+2408508,Ouro Branco,Central Potiguar,Seridó Oriental,602.0,0.338,1613.0,0.398,1042.0,3.0,Semiárido,26,34
+2408607,Paraná,Oeste Potiguar,Pau dos Ferros,836.0,0.26,1582.0,0.504,891.0,4.5,Subúmido seco,91,126
+2408805,Parazinho,Agreste Potiguar,Baixa Verde,673.0,0.308,1477.0,0.33,1017.0,0.94,Semiárido,36,62
+2408706,Paraú,Oeste Potiguar,Médio Oeste,676.0,0.35,1641.0,0.457,1015.0,2.58,Semiárido,39,64
+2408904,Parelhas,Central Potiguar,Seridó Oriental,581.0,0.33,1538.0,0.33,1070.0,6.29,Semiárido,17,26
+2403251,Parnamirim,Leste Potiguar,Natal,1225.0,0.248,1511.0,0.905,489.0,2.34,Úmido/subúmido,165,160
+2409100,Passa e Fica,Agreste Potiguar,Agreste Potiguar,826.0,0.263,1428.0,0.411,871.0,2.95,Semiárido,102,124
+2409209,Passagem,Agreste Potiguar,Agreste Potiguar,761.0,0.244,1456.0,0.619,649.0,2.02,Subúmido seco,142,97
+2409308,Patu,Oeste Potiguar,Umarizal,775.0,0.293,1589.0,0.504,886.0,5.02,Subúmido seco,94,101
+2409407,Pau dos Ferros,Oeste Potiguar,Pau dos Ferros,788.0,0.272,1616.0,0.484,925.0,2.12,Semiárido,77,103
+2409506,Pedra Grande,Leste Potiguar,Litoral Nordeste,722.0,0.3,1515.0,0.389,963.0,0.88,Semiárido,57,90
+2409605,Pedra Preta,Central Potiguar,Angicos,537.0,0.34,1437.0,0.326,998.0,2.16,Semiárido,45,11
+2409704,Pedro Avelino,Central Potiguar,Angicos,499.0,0.368,1523.0,0.323,1069.0,1.64,Semiárido,18,4
+2409803,Pedro Velho,Leste Potiguar,Litoral Sul,966.0,0.257,1490.0,0.774,530.0,3.59,Úmido/subúmido,155,149
+2409902,Pendências,Oeste Potiguar,Vale do Açu,599.0,0.365,1616.0,0.374,1075.0,1.14,Semiárido,12,32
+2410009,Pilões,Oeste Potiguar,Pau dos Ferros,820.0,0.286,1595.0,0.502,881.0,2.66,Subúmido seco,95,118
+2410207,Portalegre,Oeste Potiguar,Pau dos Ferros,829.0,0.301,1501.0,0.627,714.0,11.58,Subúmido seco,136,125
+2410256,Porto do Mangue,Oeste Potiguar,Vale do Açu,589.0,0.376,1683.0,0.395,1095.0,1.33,Semiárido,4,28
+2410108,Poço Branco,Agreste Potiguar,Baixa Verde,807.0,0.272,1428.0,0.566,723.0,1.83,Subúmido seco,135,112
+2410405,Pureza,Leste Potiguar,Litoral Nordeste,940.0,0.268,1458.0,0.571,734.0,1.3,Subúmido seco,131,147
+2410504,Rafael Fernandes,Oeste Potiguar,Pau dos Ferros,811.0,0.275,1607.0,0.502,908.0,2.59,Subúmido seco,85,114
+2410603,Rafael Godeiro,Oeste Potiguar,Umarizal,797.0,0.29,1604.0,0.497,896.0,2.94,Semiárido,89,108
+2410702,Riacho da Cruz,Oeste Potiguar,Pau dos Ferros,823.0,0.318,1616.0,0.462,941.0,3.99,Semiárido,71,121
+2410801,Riacho de Santana,Oeste Potiguar,Serra de São Miguel,849.0,0.263,1562.0,0.531,866.0,8.32,Subúmido seco,103,135
+2410900,Riachuelo,Agreste Potiguar,Agreste Potiguar,663.0,0.286,1401.0,0.438,834.0,3.59,Semiárido,111,56
+2408953,Rio do Fogo,Leste Potiguar,Litoral Nordeste,1019.0,0.27,1505.0,0.688,656.0,1.22,Úmido/subúmido,140,152
+2411007,Rodolfo Fernandes,Oeste Potiguar,Pau dos Ferros,760.0,0.307,1623.0,0.454,956.0,2.45,Semiárido,62,96
+2411106,Ruy Barbosa,Agreste Potiguar,Borborema Potiguar,615.0,0.3,1385.0,0.398,874.0,6.62,Semiárido,100,36
+2411205,Santa Cruz,Agreste Potiguar,Borborema Potiguar,552.0,0.283,1418.0,0.354,944.0,4.67,Semiárido,69,13
+2409332,Santa Maria,Agreste Potiguar,Agreste Potiguar,663.0,0.276,1411.0,0.542,726.0,1.79,Subúmido seco,133,57
+2411403,Santana do Matos,Central Potiguar,Serra de Santana,617.0,0.361,1580.0,0.372,1070.0,4.41,Semiárido,16,39
+2411429,Santana do Seridó,Central Potiguar,Seridó Oriental,575.0,0.34,1574.0,0.369,1047.0,4.2,Semiárido,23,24
+2411502,Santo Antônio,Agreste Potiguar,Agreste Potiguar,767.0,0.248,1442.0,0.475,799.0,1.88,Semiárido,125,98
+2413102,Senador Elói de Souza,Agreste Potiguar,Agreste Potiguar,644.0,0.269,1413.0,0.438,828.0,1.72,Semiárido,116,51
+2413201,Senador Georgino Avelino,Leste Potiguar,Litoral Sul,1374.0,0.255,1519.0,0.855,514.0,2.34,Úmido/subúmido,160,167
+2410306,Serra Caiada,Agreste Potiguar,Agreste Potiguar,660.0,0.271,1407.0,0.394,881.0,2.43,Semiárido,96,54
+2413409,Serra Negra do Norte,Central Potiguar,Seridó Ocidental,747.0,0.316,1607.0,0.447,979.0,4.17,Semiárido,52,94
+2413300,Serra de São Bento,Agreste Potiguar,Borborema Potiguar,775.0,0.263,1377.0,0.43,816.0,7.88,Semiárido,120,100
+2413359,Serra do Mel,Oeste Potiguar,Mossoró,615.0,0.363,1625.0,0.432,1017.0,1.23,Semiárido,35,37
+2413508,Serrinha,Agreste Potiguar,Agreste Potiguar,719.0,0.257,1431.0,0.438,838.0,1.82,Semiárido,108,87
+2413557,Serrinha dos Pintos,Oeste Potiguar,Umarizal,801.0,0.282,1550.0,0.563,797.0,8.27,Subúmido seco,126,109
+2413607,Severiano Melo,Oeste Potiguar,Pau dos Ferros,684.0,0.32,1609.0,0.447,955.0,2.3,Semiárido,63,70
+2411601,São Bento do Norte,Central Potiguar,Macau,702.0,0.313,1527.0,0.376,991.0,0.82,Semiárido,50,77
+2411700,São Bento do Trairí,Agreste Potiguar,Borborema Potiguar,661.0,0.28,1422.0,0.347,956.0,6.1,Semiárido,61,55
+2411809,São Fernando,Central Potiguar,Seridó Ocidental,666.0,0.322,1630.0,0.43,1020.0,2.88,Semiárido,31,59
+2411908,São Francisco do Oeste,Oeste Potiguar,Pau dos Ferros,785.0,0.285,1607.0,0.485,919.0,3.7,Semiárido,79,102
+2412005,São Gonçalo do Amarante,Leste Potiguar,Macaíba,1086.0,0.253,1495.0,0.829,529.0,2.0,Úmido/subúmido,156,155
+2412203,São José de Mipibu,Leste Potiguar,Macaíba,1086.0,0.249,1489.0,0.819,523.0,2.06,Úmido/subúmido,158,156
+2412302,São José do Campestre,Agreste Potiguar,Borborema Potiguar,677.0,0.258,1421.0,0.34,963.0,4.25,Semiárido,58,66
+2412401,São José do Seridó,Central Potiguar,Seridó Oriental,614.0,0.338,1632.0,0.395,1076.0,2.64,Semiárido,9,35
+2412104,São João do Sabugi,Central Potiguar,Seridó Ocidental,706.0,0.328,1615.0,0.444,991.0,2.71,Semiárido,49,79
+2412500,São Miguel,Oeste Potiguar,Serra de São Miguel,790.0,0.262,1487.0,0.574,812.0,8.15,Subúmido seco,122,105
+2412559,São Miguel do Gostoso,Leste Potiguar,Litoral Nordeste,813.0,0.286,1504.0,0.415,921.0,1.01,Semiárido,78,115
+2412609,São Paulo do Potengi,Agreste Potiguar,Agreste Potiguar,627.0,0.284,1411.0,0.44,829.0,2.51,Semiárido,113,45
+2412708,São Pedro,Agreste Potiguar,Agreste Potiguar,717.0,0.273,1418.0,0.555,706.0,2.53,Subúmido seco,138,86
+2412807,São Rafael,Oeste Potiguar,Vale do Açu,705.0,0.363,1647.0,0.44,1046.0,2.89,Semiárido,24,78
+2412906,São Tomé,Agreste Potiguar,Borborema Potiguar,553.0,0.317,1404.0,0.348,952.0,8.5,Semiárido,64,15
+2413003,São Vicente,Central Potiguar,Serra de Santana,552.0,0.342,1544.0,0.381,1034.0,6.59,Semiárido,27,14
+2413706,Sítio Novo,Agreste Potiguar,Borborema Potiguar,589.0,0.29,1395.0,0.366,913.0,6.24,Semiárido,82,29
+2413805,Taboleiro Grande,Oeste Potiguar,Pau dos Ferros,802.0,0.308,1614.0,0.47,932.0,4.53,Semiárido,74,110
+2413904,Taipu,Leste Potiguar,Litoral Nordeste,980.0,0.273,1457.0,0.66,650.0,2.04,Úmido/subúmido,141,150
+2414001,Tangará,Agreste Potiguar,Borborema Potiguar,621.0,0.268,1411.0,0.344,951.0,3.21,Semiárido,65,43
+2414100,Tenente Ananias,Oeste Potiguar,Pau dos Ferros,843.0,0.265,1570.0,0.521,854.0,5.57,Subúmido seco,106,130
+2414159,Tenente Laurentino Cruz,Central Potiguar,Serra de Santana,585.0,0.347,1487.0,0.433,945.0,6.58,Semiárido,68,27
+2411056,Tibau,Oeste Potiguar,Mossoró,690.0,0.386,1706.0,0.474,1030.0,0.92,Semiárido,28,73
+2414209,Tibau do Sul,Leste Potiguar,Litoral Sul,1286.0,0.259,1519.0,0.874,499.0,2.78,Úmido/subúmido,161,164
+2414308,Timbaúba dos Batistas,Central Potiguar,Seridó Ocidental,693.0,0.319,1622.0,0.434,1007.0,2.37,Semiárido,42,76
+2414407,Touros,Leste Potiguar,Litoral Nordeste,901.0,0.276,1479.0,0.526,791.0,1.18,Subúmido seco,128,143
+2414456,Triunfo Potiguar,Oeste Potiguar,Médio Oeste,744.0,0.347,1609.0,0.478,969.0,7.66,Semiárido,54,93
+2414506,Umarizal,Oeste Potiguar,Umarizal,883.0,0.302,1603.0,0.483,909.0,2.55,Semiárido,84,141
+2414605,Upanema,Oeste Potiguar,Médio Oeste,680.0,0.348,1633.0,0.446,1012.0,1.43,Semiárido,40,68
+2414753,Venha-Ver,Oeste Potiguar,Serra de São Miguel,817.0,0.247,1497.0,0.562,830.0,7.69,Subúmido seco,112,116
+2414803,Vera Cruz,Agreste Potiguar,Agreste Potiguar,914.0,0.243,1464.0,0.679,605.0,1.4,Úmido/subúmido,146,145
+2415008,Vila Flor,Leste Potiguar,Litoral Sul,1315.0,0.262,1514.0,0.897,481.0,2.1,Úmido/subúmido,166,166
+2414902,Viçosa,Oeste Potiguar,Pau dos Ferros,930.0,0.316,1575.0,0.517,855.0,5.15,Subúmido seco,105,146
+2414704,Várzea,Agreste Potiguar,Agreste Potiguar,720.0,0.24,1457.0,0.621,643.0,2.53,Subúmido seco,143,88
+2400406,Água Nova,Oeste Potiguar,Serra de São Miguel,839.0,0.264,1575.0,0.523,878.0,6.81,Subúmido seco,98,128

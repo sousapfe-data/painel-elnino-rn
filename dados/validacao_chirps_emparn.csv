@@ -1,0 +1,107 @@
+id_estacao,municipio_emparn,posto,mesorregiao,anos_usados,qualidade_serie,emparn_mm_ano,chirps_mm_ano,chirps_menos_emparn_mm,diferenca_pct,posto_ana
+EMPARN_026,Serrinha,EMATER,Agreste Potiguar,15,regular,841.5,744.1,-97.4,-11.6,False
+EMPARN_038,Jaçanã,EMATER,Agreste Potiguar,15,regular,714.3,529.8,-184.5,-25.8,False
+EMPARN_067,Lajes,PREFEITURA,Central Potiguar,15,regular,410.0,368.7,-41.3,-10.1,False
+EMPARN_086,Serra Negra do Norte,EMATER,Central Potiguar,15,regular,735.2,763.2,28.0,3.8,False
+EMPARN_087,Serra Negra do Norte,SERRA NEGRA DO NORTE - ANA,Central Potiguar,15,regular,856.0,758.2,-97.8,-11.4,True
+EMPARN_092,Acari,PARTICULAR,Central Potiguar,15,regular,511.8,514.0,2.2,0.4,False
+EMPARN_197,Rafael Fernandes,EMATER,Oeste Potiguar,15,regular,751.1,805.7,54.6,7.3,False
+EMPARN_207,Água Nova,PREFEITURA,Oeste Potiguar,15,regular,762.5,833.9,71.4,9.4,False
+EMPARN_216,Venha-Ver,EMATER,Oeste Potiguar,15,regular,744.5,829.9,85.4,11.5,False
+EMPARN_244,Ipanguaçu,EMATER,Oeste Potiguar,15,regular,578.5,660.9,82.4,14.2,False
+EMPARN_250,Pendências,EMATER,Oeste Potiguar,15,regular,599.9,604.0,4.1,0.7,False
+EMPARN_036,Barcelona,BARCELONA - ANA,Agreste Potiguar,16,regular,481.3,592.9,111.6,23.2,True
+EMPARN_037,Coronel Ezequiel,PARTICULAR,Agreste Potiguar,16,regular,624.8,493.4,-131.4,-21.0,False
+EMPARN_056,Afonso Bezerra,FAZENDA SÃO SEBASTIÃO - ANA,Central Potiguar,16,regular,516.3,573.7,57.4,11.1,True
+EMPARN_064,Jardim de Angicos,EMATER,Central Potiguar,16,regular,575.1,532.3,-42.8,-7.4,False
+EMPARN_065,Jardim de Angicos,SÍTIO BOA ESPERANÇA - ANA,Central Potiguar,16,regular,492.0,595.5,103.5,21.0,True
+EMPARN_069,Pedra Preta,EMATER,Central Potiguar,16,regular,515.6,470.6,-45.0,-8.7,False
+EMPARN_113,Cerro Corá,EMATER,Central Potiguar,16,regular,578.5,588.6,10.1,1.7,False
+EMPARN_135,Espírito Santo,PREFEITURA,Leste Potiguar,16,regular,835.1,782.1,-53.0,-6.3,False
+EMPARN_140,Ceará-Mirim,DOM MARCOLINO - ANA,Leste Potiguar,16,regular,1247.3,1081.9,-165.4,-13.3,True
+EMPARN_170,Paraú,PREFEITURA,Oeste Potiguar,16,regular,633.3,660.2,26.9,4.3,False
+EMPARN_185,Alexandria,EMATER,Oeste Potiguar,16,regular,678.2,823.3,145.1,21.4,False
+EMPARN_199,Rodolfo Fernandes,PREFEITURA,Oeste Potiguar,16,regular,688.3,697.6,9.3,1.4,False
+EMPARN_206,Viçosa,PREFEITURA,Oeste Potiguar,16,regular,866.5,954.2,87.7,10.1,False
+EMPARN_208,Coronel João Pessoa,EMATER,Oeste Potiguar,16,regular,799.1,794.6,-4.5,-0.6,False
+EMPARN_048,São José do Campestre,EMATER,Agreste Potiguar,17,regular,609.8,685.3,75.5,12.4,False
+EMPARN_094,Carnaúba dos Dantas,EMATER,Central Potiguar,17,regular,550.0,518.8,-31.2,-5.7,False
+EMPARN_182,Serra do Mel,PREFEITURA,Oeste Potiguar,17,regular,624.0,600.7,-23.3,-3.7,False
+EMPARN_194,Pilões,PREFEITURA,Oeste Potiguar,17,regular,655.9,819.5,163.6,24.9,False
+EMPARN_213,Riacho de Santana,EMATER,Oeste Potiguar,17,regular,837.5,828.5,-9.0,-1.1,False
+EMPARN_023,São Pedro,EMATER,Agreste Potiguar,18,regular,649.5,739.4,89.9,13.8,False
+EMPARN_106,Santana do Seridó,EMATER,Central Potiguar,18,regular,610.3,603.6,-6.7,-1.1,False
+EMPARN_118,Lagoa Nova,"EMATER/ST, HUMAITA",Central Potiguar,18,regular,491.9,548.3,56.4,11.5,False
+EMPARN_210,Doutor Severiano,EMATER,Oeste Potiguar,18,regular,795.1,868.0,72.9,9.2,False
+EMPARN_220,Antônio Martins,SITIO AREIAS - ex acude Corredor,Oeste Potiguar,18,regular,568.9,790.6,221.7,39.0,False
+EMPARN_020,Santo Antônio,EMATER,Agreste Potiguar,19,regular,860.0,744.1,-115.9,-13.5,False
+EMPARN_045,Santa Cruz,EMATER,Agreste Potiguar,19,regular,457.9,508.0,50.1,10.9,False
+EMPARN_183,Tibau,PREFEITURA,Oeste Potiguar,19,regular,542.2,669.3,127.1,23.4,False
+EMPARN_205,Tenente Ananias,EMATER - SÍTIO MORORÓ,Oeste Potiguar,19,regular,686.5,850.2,163.7,23.8,False
+EMPARN_232,Umarizal,FAZENDA CAMPONESA,Oeste Potiguar,19,regular,720.1,883.2,163.1,22.6,False
+EMPARN_012,Monte Alegre,EMATER,Agreste Potiguar,20,regular,1051.4,996.7,-54.7,-5.2,False
+EMPARN_097,Currais Novos,"SEC, Meio Ambiente (Ex CERSEL)",Central Potiguar,20,regular,541.9,529.6,-12.3,-2.3,False
+EMPARN_109,São José do Seridó,FAZENDA CAATINGA GRANDE,Central Potiguar,20,regular,571.2,615.7,44.5,7.8,False
+EMPARN_240,Assu,PARTICULAR,Oeste Potiguar,20,regular,644.4,625.1,-19.3,-3.0,False
+EMPARN_049,São José do Campestre,SÃO JOSÉ DO CAMPESTRE - ANA,Agreste Potiguar,21,regular,981.6,742.0,-239.6,-24.4,True
+EMPARN_050,São Tomé,EMATER,Agreste Potiguar,21,regular,482.0,529.1,47.1,9.8,False
+EMPARN_131,Baía Formosa,DESTILARIA VALE VERDE,Leste Potiguar,21,regular,1665.4,1369.2,-296.2,-17.8,False
+EMPARN_167,Campo Grande,PARTICULAR  2,Oeste Potiguar,21,regular,858.1,767.6,-90.5,-10.6,False
+EMPARN_172,Upanema,PREFEITURA,Oeste Potiguar,21,regular,638.5,689.1,50.6,7.9,False
+EMPARN_001,Boa Saúde,EMATER,Agreste Potiguar,22,regular,695.0,740.9,45.9,6.6,False
+EMPARN_013,Nova Cruz,EMATER,Agreste Potiguar,22,regular,772.9,782.6,9.7,1.3,False
+EMPARN_029,Bento Fernandes,RIACHO DOS PAUS,Agreste Potiguar,22,regular,698.3,770.6,72.3,10.4,False
+EMPARN_058,Angicos,PREFEITURA,Central Potiguar,22,regular,522.7,488.1,-34.6,-6.6,False
+EMPARN_060,Caiçara do Rio do Vento,PARTICULAR,Central Potiguar,22,regular,442.3,675.6,233.3,52.7,False
+EMPARN_120,Santana do Matos,EMATER,Central Potiguar,22,regular,612.4,734.6,122.2,19.9,False
+EMPARN_174,Areia Branca,EMATER,Oeste Potiguar,22,regular,526.9,639.6,112.7,21.4,False
+EMPARN_223,Lucrécia,EMATER,Oeste Potiguar,22,regular,872.4,809.0,-63.4,-7.3,False
+EMPARN_054,Tangará,EMATER,Agreste Potiguar,23,regular,512.3,675.9,163.6,31.9,False
+EMPARN_079,Caicó,CONV ACUDE ITANS,Central Potiguar,23,regular,569.4,644.8,75.4,13.2,False
+EMPARN_084,São João do Sabugi,EMATER,Central Potiguar,23,regular,679.7,689.5,9.8,1.4,False
+EMPARN_102,Ouro Branco,SINDICATO DOS TRABALHADORES RURAIS,Central Potiguar,23,regular,565.6,615.5,49.9,8.8,False
+EMPARN_104,Parelhas,EMATER,Central Potiguar,23,regular,529.9,567.4,37.5,7.1,False
+EMPARN_153,Parnamirim,BASE FISICA DA EMPARN,Leste Potiguar,23,regular,1552.2,1281.6,-270.6,-17.4,False
+EMPARN_166,Campo Grande,PARTICULAR,Oeste Potiguar,23,regular,704.6,740.2,35.6,5.1,False
+EMPARN_175,Baraúna,EMATER,Oeste Potiguar,23,regular,651.5,711.1,59.6,9.1,False
+EMPARN_070,Pedro Avelino,BASE FISICA DA EMPARN,Central Potiguar,24,boa,573.8,583.3,9.5,1.7,False
+EMPARN_082,São Fernando,EMATER,Central Potiguar,24,boa,618.8,673.8,55.0,8.9,False
+EMPARN_121,São Vicente,EMATER(Ex-PARTICULAR),Central Potiguar,24,boa,581.2,549.5,-31.7,-5.4,False
+EMPARN_253,São Rafael,EMATER,Oeste Potiguar,24,boa,716.1,795.8,79.7,11.1,False
+EMPARN_156,Apodi,BASE FISICA DA EMPARN,Oeste Potiguar,25,boa,683.8,666.4,-17.4,-2.5,False
+EMPARN_168,Janduís,EMATER,Oeste Potiguar,25,boa,748.7,688.1,-60.6,-8.1,False
+EMPARN_243,Ipanguaçu,BASE FISICA DA EMPARN,Oeste Potiguar,25,boa,592.4,618.5,26.1,4.4,False
+EMPARN_039,Japi,PARTICULAR,Agreste Potiguar,26,boa,460.2,708.0,247.8,53.9,False
+EMPARN_053,Tangará,ACUDE TRAIRI,Agreste Potiguar,26,boa,519.4,617.0,97.6,18.8,False
+EMPARN_143,Macaíba,PIRIPIRI,Leste Potiguar,26,boa,1220.6,1081.2,-139.4,-11.4,False
+EMPARN_146,São Gonçalo do Amarante,BASE FISICA DA EMPARN,Leste Potiguar,26,boa,1261.0,1079.5,-181.5,-14.4,False
+EMPARN_158,Caraúbas,PARTICULAR,Oeste Potiguar,26,boa,700.6,646.1,-54.5,-7.8,False
+EMPARN_198,Riacho da Cruz,EMATER,Oeste Potiguar,26,boa,710.4,842.8,132.4,18.6,False
+EMPARN_224,Martins,PARTICULAR,Oeste Potiguar,26,boa,1171.6,1009.5,-162.1,-13.8,False
+EMPARN_228,Patu,PARTICULAR,Oeste Potiguar,26,boa,818.5,794.5,-24.0,-2.9,False
+EMPARN_247,Jucurutu,EMATER,Oeste Potiguar,26,boa,713.0,723.5,10.5,1.5,False
+EMPARN_003,Bom Jesus,PARTICULAR,Agreste Potiguar,27,boa,805.5,758.5,-47.0,-5.8,False
+EMPARN_022,São Paulo do Potengi,EMATER,Agreste Potiguar,27,boa,635.3,598.0,-37.3,-5.9,False
+EMPARN_071,Pedro Avelino,PARTICULAR,Central Potiguar,27,boa,427.7,507.0,79.3,18.6,False
+EMPARN_095,Cruzeta,BASE FISICA DA EMPARN,Central Potiguar,27,boa,633.7,596.6,-37.1,-5.9,False
+EMPARN_099,Jardim do Seridó,Prefeitura,Central Potiguar,27,boa,575.1,583.8,8.7,1.5,False
+EMPARN_187,Itaú,PARTICULAR,Oeste Potiguar,27,boa,674.0,709.1,35.1,5.2,False
+EMPARN_193,Pau dos Ferros,PARTICULAR,Oeste Potiguar,27,boa,768.2,760.5,-7.7,-1.0,False
+EMPARN_032,João Câmara,CENTRO SAUDE,Agreste Potiguar,28,boa,670.0,653.3,-16.7,-2.5,False
+EMPARN_100,Jardim do Seridó,SÍTIO VOLTA - ANA,Central Potiguar,28,boa,852.7,583.8,-268.9,-31.5,True
+EMPARN_226,Olho d'Água do Borges,PARTICULAR,Oeste Potiguar,28,boa,734.2,710.0,-24.2,-3.3,False
+EMPARN_005,Ielmo Marinho,FAZENDA POTENGI - ANA,Agreste Potiguar,29,boa,1312.7,882.3,-430.4,-32.8,True
+EMPARN_077,Caicó,ACUDE MUNDO NOVO-EMPARN,Central Potiguar,29,boa,537.4,676.0,138.6,25.8,False
+EMPARN_089,Timbaúba dos Batistas,ACUDE LAGOINHA - ANA,Central Potiguar,29,boa,997.0,713.5,-283.5,-28.4,True
+EMPARN_152,Natal,UFRN - INMET,Leste Potiguar,29,boa,1720.9,1284.1,-436.8,-25.4,False
+EMPARN_160,Felipe Guerra,PEDRA DE ABELHAS - ANA,Oeste Potiguar,29,boa,1009.2,592.8,-416.4,-41.3,True
+EMPARN_165,Campo Grande,AUGUSTO SEVERO - ANA,Oeste Potiguar,29,boa,1048.3,730.6,-317.7,-30.3,True
+EMPARN_239,Assu,MENDUBIM DE BAIXO - ANA,Oeste Potiguar,29,boa,942.8,606.7,-336.1,-35.6,True
+EMPARN_046,Santa Cruz,SANTA CRUZ - ANA,Agreste Potiguar,30,boa,684.2,449.3,-234.9,-34.3,True
+EMPARN_078,Caicó,CAICÓ - ANA,Central Potiguar,30,boa,903.6,644.8,-258.8,-28.6,True
+EMPARN_149,São José de Mipibu,ENGENHO OLHO D'ÁGUA - ANA,Leste Potiguar,30,boa,1905.1,1232.1,-673.0,-35.3,True
+EMPARN_163,Governador Dix-Sept Rosado,GOVERNADOR DIX-SEPT ROSADO - ANA,Oeste Potiguar,30,boa,970.4,652.2,-318.2,-32.8,True
+EMPARN_173,Upanema,UPANEMA - ANA,Oeste Potiguar,30,boa,1026.1,689.1,-337.0,-32.8,True
+EMPARN_177,Mossoró,FAZENDA ANGICOS - ANA,Oeste Potiguar,30,boa,741.9,665.4,-76.5,-10.3,True
+EMPARN_178,Mossoró,MOSSORÓ - ANA,Oeste Potiguar,30,boa,1006.9,675.5,-331.4,-32.9,True
+EMPARN_249,Pendências,ANA,Oeste Potiguar,30,boa,938.1,614.4,-323.7,-34.5,True
