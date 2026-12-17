@@ -1,0 +1,168 @@
+cod_ibge,municipio,visitado_protetor_bioma,incendio_vegetacao,incendio_lixo_entulho,captura_abelhas_insetos
+2400109,Acari,Sim,3,1,0
+2400208,Açu,Não,90,6,55
+2400307,Afonso Bezerra,Sim,2,0,2
+2400406,Água Nova,Sim,1,0,0
+2400505,Alexandria,Sim,4,0,0
+2400604,Almino Afonso,Sim,11,0,2
+2400703,Alto do Rodrigues,Sim,2,0,2
+2400802,Angicos,Sim,4,0,5
+2400901,Antônio Martins,Sim,10,0,0
+2401008,Apodi,Não,108,23,55
+2401107,Areia Branca,Sim,2,4,20
+2401206,Arês,Não,6,0,5
+2401305,Campo Grande,Sim,1,0,0
+2401404,Baía Formosa,Não,0,0,1
+2401453,Baraúna,Sim,4,0,3
+2401503,Barcelona,Sim,0,0,0
+2401602,Bento Fernandes,Não,1,0,8
+2401651,Bodó,Sim,0,1,0
+2401701,Bom Jesus,Sim,1,0,7
+2401800,Brejinho,Sim,2,0,7
+2401859,Caiçara do Norte,Sim,0,0,1
+2401909,Caiçara do Rio do Vento,Sim,0,0,2
+2402006,Caicó,Sim,151,21,57
+2402105,Campo Redondo,Sim,1,0,3
+2402204,Canguaretama,Não,5,0,19
+2402303,Caraúbas,Sim,8,0,4
+2402402,Carnaúba dos Dantas,Sim,2,0,0
+2402501,Carnaubais,Sim,7,0,1
+2402600,Ceará-Mirim,Não,28,0,67
+2402709,Cerro Corá,Sim,1,0,1
+2402808,Coronel Ezequiel,Sim,0,0,0
+2402907,Coronel João Pessoa,Sim,1,0,0
+2403004,Cruzeta,Sim,0,0,0
+2403103,Currais Novos,Sim,19,28,63
+2403202,Doutor Severiano,Sim,1,0,0
+2403251,Parnamirim,Não,94,13,123
+2403301,Encanto,Sim,15,0,2
+2403400,Equador,Sim,0,0,0
+2403509,Espírito Santo,Não,3,0,2
+2403608,Extremoz,Não,52,9,49
+2403707,Felipe Guerra,Sim,11,2,6
+2403756,Fernando Pedroza,Sim,1,0,1
+2403806,Florânia,Sim,3,0,0
+2403905,Francisco Dantas,Sim,6,0,1
+2404002,Frutuoso Gomes,Sim,2,0,1
+2404101,Galinhos,Não,0,0,0
+2404200,Goianinha,Não,25,1,81
+2404309,Governador Dix-Sept Rosado,Sim,5,1,1
+2404408,Grossos,Sim,0,0,12
+2404507,Guamaré,Sim,0,0,2
+2404606,Ielmo Marinho,Sim,0,0,10
+2404705,Ipanguaçu,Sim,11,1,4
+2404804,Ipueira,Sim,0,0,0
+2404853,Itajá,Sim,3,1,4
+2404903,Itaú,Sim,7,0,1
+2405009,Jaçanã,Sim,0,0,1
+2405108,Jandaíra,Sim,0,0,0
+2405207,Janduís,Sim,4,0,0
+2405306,Januário Cicco,Sim,0,0,7
+2405405,Japi,Sim,2,0,4
+2405504,Jardim de Angicos,Sim,0,0,5
+2405603,Jardim de Piranhas,Sim,7,0,10
+2405702,Jardim do Seridó,Sim,1,0,8
+2405801,João Câmara,Não,15,0,100
+2405900,João Dias,Sim,0,0,0
+2406007,José da Penha,Sim,8,0,0
+2406106,Jucurutu,Sim,3,0,5
+2406155,Jundiá,Sim,2,0,2
+2406205,Lagoa d'Anta,Sim,0,0,0
+2406304,Lagoa de Pedras,Sim,3,0,1
+2406403,Lagoa de Velhos,Sim,0,0,0
+2406502,Lagoa Nova,Sim,3,0,2
+2406601,Lagoa Salgada,Sim,2,0,3
+2406700,Lajes,Não,0,0,0
+2406809,Lajes Pintadas,Sim,0,0,5
+2406908,Lucrécia,Sim,1,0,4
+2407005,Luís Gomes,Sim,2,0,1
+2407104,Macaíba,Sim,48,2,34
+2407203,Macau,Sim,0,0,1
+2407252,Major Sales,Sim,1,0,0
+2407302,Marcelino Vieira,Sim,9,0,1
+2407401,Martins,Sim,1,0,2
+2407500,Maxaranguape,Não,1,0,9
+2407609,Messias Targino,Sim,13,0,0
+2407708,Montanhas,Sim,0,0,2
+2407807,Monte Alegre,Não,7,0,10
+2407906,Monte das Gameleiras,Sim,0,0,0
+2408003,Mossoró,Não,286,114,269
+2408102,Natal,Não,154,50,344
+2408201,Nísia Floresta,Não,15,3,22
+2408300,Nova Cruz,Sim,2,0,4
+2408409,Olho d'Água do Borges,Sim,6,0,0
+2408508,Ouro Branco,Sim,0,0,0
+2408607,Paraná,Sim,2,0,0
+2408706,Paraú,Sim,1,0,0
+2408805,Parazinho,Sim,1,0,1
+2408904,Parelhas,Sim,2,0,5
+2408953,Rio do Fogo,Não,2,0,4
+2409100,Passa e Fica,Sim,0,0,0
+2409209,Passagem,Não,0,0,1
+2409308,Patu,Sim,59,7,13
+2409332,Santa Maria,Não,0,0,6
+2409407,Pau dos Ferros,Não,93,10,24
+2409506,Pedra Grande,Sim,0,0,6
+2409605,Pedra Preta,Sim,0,0,0
+2409704,Pedro Avelino,Sim,0,0,0
+2409803,Pedro Velho,Não,1,0,1
+2409902,Pendências,Sim,0,1,0
+2410009,Pilões,Sim,0,0,0
+2410108,Poço Branco,Sim,0,0,6
+2410207,Portalegre,Sim,2,0,1
+2410256,Porto do Mangue,Sim,0,0,0
+2410306,Serra Caiada,Sim,2,0,4
+2410405,Pureza,Sim,4,0,1
+2410504,Rafael Fernandes,Sim,38,1,8
+2410603,Rafael Godeiro,Sim,10,0,0
+2410702,Riacho da Cruz,Sim,1,0,0
+2410801,Riacho de Santana,Sim,4,0,0
+2410900,Riachuelo,Sim,1,0,4
+2411007,Rodolfo Fernandes,Sim,3,0,1
+2411056,Tibau,Sim,2,0,15
+2411106,Ruy Barbosa,Sim,0,0,0
+2411205,Santa Cruz,Sim,14,1,42
+2411403,Santana do Matos,Sim,0,0,1
+2411429,Santana do Seridó,Sim,0,0,0
+2411502,Santo Antônio,Sim,1,0,7
+2411601,São Bento do Norte,Não,0,0,2
+2411700,São Bento do Trairi,Sim,0,0,0
+2411809,São Fernando,Sim,2,0,0
+2411908,São Francisco do Oeste,Sim,1,0,2
+2412005,São Gonçalo do Amarante,Não,98,12,97
+2412104,São João do Sabugi,Sim,7,0,1
+2412203,São José de Mipibu,Não,20,1,54
+2412302,São José do Campestre,Sim,0,0,3
+2412401,São José do Seridó,Sim,2,0,6
+2412500,São Miguel,Sim,2,0,0
+2412559,São Miguel do Gostoso,Não,0,0,1
+2412609,São Paulo do Potengi,Não,0,0,5
+2412708,São Pedro,Não,3,0,8
+2412807,São Rafael,Sim,0,0,1
+2412906,São Tomé,Sim,0,0,5
+2413003,São Vicente,Sim,0,0,1
+2413102,Senador Elói de Souza,Sim,0,0,0
+2413201,Senador Georgino Avelino,Não,2,0,8
+2413300,Serra de São Bento,Sim,0,0,0
+2413359,Serra do Mel,Sim,3,1,0
+2413409,Serra Negra do Norte,Sim,8,0,2
+2413508,Serrinha,Sim,0,0,0
+2413557,Serrinha dos Pintos,Não,2,0,0
+2413607,Severiano Melo,Sim,6,0,1
+2413706,Sítio Novo,Sim,0,0,0
+2413805,Taboleiro Grande,Sim,2,0,0
+2413904,Taipu,Sim,2,0,9
+2414001,Tangará,Sim,2,0,0
+2414100,Tenente Ananias,Sim,4,0,1
+2414159,Tenente Laurentino Cruz,Sim,0,0,1
+2414209,Tibau do Sul,Não,10,0,9
+2414308,Timbaúba dos Batistas,Sim,2,0,0
+2414407,Touros,Não,4,0,8
+2414456,Triunfo Potiguar,Sim,0,0,0
+2414506,Umarizal,Sim,5,0,3
+2414605,Upanema,Sim,1,1,6
+2414704,Várzea,Sim,2,0,4
+2414753,Venha-Ver,Sim,0,0,0
+2414803,Vera Cruz,Sim,1,0,20
+2414902,Viçosa,Sim,0,0,0
+2415008,Vila Flor,Não,1,0,0

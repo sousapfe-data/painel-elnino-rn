@@ -263,3 +263,14 @@ A camada e a avaliação passaram a incluir as 40 comunidades quilombolas certif
 - **Plano de ação:** nova seção "Poços previstos na matriz", com filtro por órgão (SAPE, SEDRAF e SEMARH) e os municípios onde perfurar rende mais; e "Prazos de execução", com as faixas de prazo marcadas na matriz (uma subação pode ter mais de uma), por eixo e por órgão.
 - **Aba Escolas (`#escolas`):** 112 escolas estaduais em alerta hídrico (levantamento da SEEC, Censo Escolar 2025). Inclui mapa, ranking de impacto hídrico, ficha com o que cada escola tem e o que falta, e as 24 subações propostas pela SEEC (identificadas como "SEEC-", porque os códigos A54 a A57 da matriz online pertencem a outros órgãos).
 - **Dados novos:** `dados/escolas_alerta_hidrico_rn.csv` e `dados/acoes_propostas_seec.csv`. PDFs e planilhas foram gerados de novo.
+
+## Versão 10 (17/12/2026)
+- **Matriz de 17/12/2026** (Matriz Enfrentamento_03_12_2026.xlsm), com as duas abas consideradas:
+  - `Matriz_Original_TODAS.AÇÕES`: 93 subações, R$ 1.756.554.557,43. É a base do Plano de ação, do ranking de urgência e da cobertura territorial.
+  - `Matriz_Original_Ações_RESPOSTA `: 84 subações, R$ 529.770.215,91. É a base padrão da aba Orçamento (com seletor para TODAS.AÇÕES) e marca as subações de resposta.
+  - Na aba TODAS.AÇÕES mudaram A40.2 (R$ 192 mil → R$ 248 mil), A41.1 (R$ 22,7 mi → R$ 3 mi em caixa, OGU) e A58.1 (fontes federais).
+- **Plano de ação**: filtro "Todas as ações / só resposta / só fora da resposta", selo "só em TODAS" e achados reescritos.
+- **Escolas**: nova seção "O que o Plano diz sobre as escolas" (versão 3 do Plano): 112 escolas em alerta por mesorregião e 49 escolas de Natal em níveis de risco de alagamento.
+- **Nova aba Bombeiros (CBM)**: ações do CBMRN na matriz, 4.016 ocorrências da Operação AMA (jul–nov/2026), mapa da Operação Protetor do Bioma Caatinga (132 de 167 municípios visitados) e onde reforçar a prevenção. Dados em `dados/cbm_municipios_rn.csv` e `dados/cbm_ama_ocorrencias_2026.csv`.
+- Downloads (PDF e XLSX) regenerados; a aba Subações dos XLSX ganhou a coluna "Na aba RESPOSTA".
+- **Layout novo** adotado em `index.html`: mesma paleta, navegação lateral numerada em telas largas, cabeçalho centralizado, tipografia IBM Plex e indicadores em formato de instrumento. O layout anterior, com o mesmo conteúdo, fica em `layout_anterior.html`.
